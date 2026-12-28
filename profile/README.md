@@ -37,6 +37,27 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 <p><a href="https://github.com/FatalityDevelopment/MapEditor#get-started">Get started</a> · <a href="https://github.com/FatalityDevelopment/MapEditor">Repository</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/FatalityDevelopment/PX86-PS2Bios"><img src="https://raw.githubusercontent.com/FatalityDevelopment/PX86-PS2Bios/main/src/opsystem/screenshots/menu.png" alt="The main menu of the PX86 PS2 BIOS" width="100%"></a>
+<h3><a href="https://github.com/FatalityDevelopment/PX86-PS2Bios">PX86 PS2 BIOS</a></h3>
+<p><b>A PlayStation 2 BIOS of our own.</b> An original, open source boot ROM with its own menus for discs, memory cards, files and network. It comes with every PX86 download.</p>
+<p><a href="https://px86.net/">Website</a> · <a href="https://github.com/FatalityDevelopment/PX86-PS2Bios">Repository</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/FatalityDevelopment/PX86-XBoxBios"><img src="https://raw.githubusercontent.com/FatalityDevelopment/PX86-XBoxBios/main/assets/screenshots/logo.png" alt="The start animation of the PX86 Xbox BIOS" width="100%"></a>
+<h3><a href="https://github.com/FatalityDevelopment/PX86-XBoxBios">PX86 Xbox BIOS</a></h3>
+<p><b>An Xbox BIOS of our own.</b> Original, open source boot ROMs with their own kernel and a start animation drawn live by the GPU. They come with every PX86 download.</p>
+<p><a href="https://px86.net/">Website</a> · <a href="https://github.com/FatalityDevelopment/PX86-XBoxBios">Repository</a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="https://github.com/FatalityDevelopment/discord-mcp">Discord MCP</a></h3>
+<p><b>Let your AI assistant run your Discord server.</b> A Model Context Protocol server in Rust, in a single program: messages, channels, roles, members, webhooks and more.</p>
+<p><a href="https://github.com/FatalityDevelopment/discord-mcp#running">Get started</a> · <a href="https://github.com/FatalityDevelopment/discord-mcp">Repository</a></p>
+</td>
+</tr>
 </table>
 
 ## Members
