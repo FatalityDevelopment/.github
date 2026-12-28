@@ -13,7 +13,7 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 <td width="110" align="center"><img src="https://raw.githubusercontent.com/FatalityDevelopment/.github/main/profile/images/robot.png" alt="A friendly AI robot" width="84"></td>
 <td>
 <h3>Our projects are MCP friendly</h3>
-<p>Bring your own AI. Claude, ChatGPT, Gemini and other <a href="https://modelcontextprotocol.io">Model Context Protocol</a> clients can debug a running game, write cheats, edit maps and run a Discord server. 🤖 marks a project with its own MCP server; PX86 and PS2Online can be worked by AI from inside Code Designer Studio.</p>
+<p>Bring your own AI. Claude, ChatGPT, Gemini and other <a href="https://modelcontextprotocol.io">Model Context Protocol</a> clients can debug a running game, write cheats, edit maps, set up a webcam and run a Discord server. 🤖 marks a project with its own MCP server; PX86 and PS2Online can be worked by AI from inside Code Designer Studio.</p>
 </td>
 </tr>
 </table>
@@ -62,11 +62,17 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/FatalityDevelopment/discord-mcp"><img src="https://raw.githubusercontent.com/FatalityDevelopment/discord-mcp/main/docs/discord.png" alt="The Discord logo" width="100%"></a>
 <h3><a href="https://github.com/FatalityDevelopment/discord-mcp">Discord MCP</a> 🤖</h3>
 <p><b>Let your AI assistant run your Discord server.</b> A Model Context Protocol server in Rust, in a single program: messages, channels, roles, members, webhooks and more.</p>
 <p><a href="https://github.com/FatalityDevelopment/discord-mcp#running">Get started</a> · <a href="https://github.com/FatalityDevelopment/discord-mcp">Repository</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/FatalityDevelopment/.github/main/profile/images/glowcam.webp" alt="GlowCam with a drawn portrait, without filters on the left of a divider and with them on the right" width="100%">
+<h3>GlowCam 🤖</h3>
+<p><b>A webcam studio for Windows.</b> Live face filters, camera controls and background effects, photos and videos, and a virtual camera for Zoom and Discord. It all runs on your own PC.</p>
+<p>Not public yet</p>
 </td>
 </tr>
 </table>
