@@ -17,7 +17,7 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 <p><a href="https://px86.net/">Website</a> · <a href="https://px86.net/download.html">Download</a> · <a href="https://github.com/FatalityDevelopment/PX86">Repository</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/FatalityDevelopment/CodeDesignerStudio"><img src="https://raw.githubusercontent.com/FatalityDevelopment/CodeDesignerStudio/main/docs/images/memory.webp" alt="SOCOM II running beside its memory in Code Designer Studio" width="100%"></a>
+<a href="https://github.com/FatalityDevelopment/CodeDesignerStudio"><img src="https://raw.githubusercontent.com/FatalityDevelopment/CodeDesignerStudio/main/docs/images/breakpoint.webp" alt="A breakpoint hit in the Code Designer Studio debugger, with the code, registers and call stack" width="100%"></a>
 <h3><a href="https://github.com/FatalityDevelopment/CodeDesignerStudio">Code Designer Studio</a></h3>
 <p><b>Play retro games, step through their code, and build your own.</b> One Windows app that works like VS Code, with the emulator, the debugger, cheat tools and Claude inside it.</p>
 <p><a href="https://github.com/FatalityDevelopment/CodeDesignerStudio/releases">Releases</a> · <a href="https://github.com/FatalityDevelopment/CodeDesignerStudio/blob/main/docs/features.md">Every feature</a> · <a href="https://github.com/FatalityDevelopment/CodeDesignerStudio">Repository</a></p>
