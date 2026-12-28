@@ -10,6 +10,16 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 
 <table>
 <tr>
+<td width="110" align="center"><img src="https://raw.githubusercontent.com/FatalityDevelopment/.github/main/profile/images/robot.png" alt="A friendly AI robot" width="84"></td>
+<td>
+<h3>Our projects are MCP friendly</h3>
+<p>Bring your own AI. Claude, ChatGPT, Gemini and other <a href="https://modelcontextprotocol.io">Model Context Protocol</a> clients can debug a running game, write cheats, edit maps and run a Discord server. 🤖 marks a project with its own MCP server; PX86 and PS2Online can be worked by AI from inside Code Designer Studio.</p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/FatalityDevelopment/PX86"><img src="https://raw.githubusercontent.com/FatalityDevelopment/PX86/main/Screenshots/ui/library.png" alt="The PX86 library" width="100%"></a>
 <h3><a href="https://github.com/FatalityDevelopment/PX86">PX86</a></h3>
@@ -18,7 +28,7 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/FatalityDevelopment/CodeDesignerStudio"><img src="https://raw.githubusercontent.com/FatalityDevelopment/CodeDesignerStudio/main/docs/images/breakpoint.webp" alt="A breakpoint hit in the Code Designer Studio debugger, with the code, registers and call stack" width="100%"></a>
-<h3><a href="https://github.com/FatalityDevelopment/CodeDesignerStudio">Code Designer Studio</a></h3>
+<h3><a href="https://github.com/FatalityDevelopment/CodeDesignerStudio">Code Designer Studio</a> 🤖</h3>
 <p><b>Play retro games, step through their code, and build your own.</b> One Windows app that works like VS Code, with the emulator, the debugger, cheat tools and Claude inside it.</p>
 <p><a href="https://github.com/FatalityDevelopment/CodeDesignerStudio/releases">Releases</a> · <a href="https://github.com/FatalityDevelopment/CodeDesignerStudio/blob/main/docs/features.md">Every feature</a> · <a href="https://github.com/FatalityDevelopment/CodeDesignerStudio">Repository</a></p>
 </td>
@@ -32,7 +42,7 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/FatalityDevelopment/MapEditor"><img src="https://raw.githubusercontent.com/FatalityDevelopment/CodeDesignerStudio/main/docs/images/map-editor.webp" alt="A SOCOM II map in the Map Editor" width="100%"></a>
-<h3><a href="https://github.com/FatalityDevelopment/MapEditor">Map Editor</a></h3>
+<h3><a href="https://github.com/FatalityDevelopment/MapEditor">Map Editor</a> 🤖</h3>
 <p><b>Build maps for the SOCOM games.</b> Move, copy and place things in 3D, reshape and paint models, change textures and animations, and write it all back to a disc image.</p>
 <p><a href="https://github.com/FatalityDevelopment/MapEditor#get-started">Get started</a> · <a href="https://github.com/FatalityDevelopment/MapEditor">Repository</a></p>
 </td>
@@ -53,7 +63,8 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<h3><a href="https://github.com/FatalityDevelopment/discord-mcp">Discord MCP</a></h3>
+<a href="https://github.com/FatalityDevelopment/discord-mcp"><img src="https://raw.githubusercontent.com/FatalityDevelopment/discord-mcp/main/docs/discord.png" alt="The Discord logo" width="100%"></a>
+<h3><a href="https://github.com/FatalityDevelopment/discord-mcp">Discord MCP</a> 🤖</h3>
 <p><b>Let your AI assistant run your Discord server.</b> A Model Context Protocol server in Rust, in a single program: messages, channels, roles, members, webhooks and more.</p>
 <p><a href="https://github.com/FatalityDevelopment/discord-mcp#running">Get started</a> · <a href="https://github.com/FatalityDevelopment/discord-mcp">Repository</a></p>
 </td>
