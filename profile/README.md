@@ -72,7 +72,6 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 <img src="https://raw.githubusercontent.com/FatalityDevelopment/.github/main/profile/images/glowcam.webp" alt="GlowCam with a drawn portrait, without filters on the left of a divider and with them on the right" width="100%">
 <h3>GlowCam 🤖</h3>
 <p><b>A webcam studio for Windows.</b> Live face filters, camera controls and background effects, photos and videos, and a virtual camera for Zoom and Discord. It all runs on your own PC.</p>
-<p>Not public yet</p>
 </td>
 </tr>
 </table>
