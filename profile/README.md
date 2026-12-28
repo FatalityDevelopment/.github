@@ -6,7 +6,7 @@
 
 Fatality Development brings old games back to life. We reverse engineer them, build emulators, debuggers and modding tools, and rebuild the online services that shut down years ago, so classics like SOCOM U.S. Navy SEALs II can be played online again on real hardware. Along the way we take on any other project that looks interesting.
 
-## Featured
+## Projects
 
 <table>
 <tr>
@@ -38,20 +38,6 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 </td>
 </tr>
 </table>
-
-## More projects
-
-| Project | What it is |
-|---|---|
-| [**Ps2Emulator**](https://github.com/FatalityDevelopment/Ps2Emulator) | A PlayStation 2 emulator in Rust, made to be debugged in Code Designer Studio. |
-| [**XboxEmulator**](https://github.com/FatalityDevelopment/XboxEmulator) | An original Xbox emulator in Rust, in its early days. |
-| [**CodeDesignerPS2**](https://github.com/FatalityDevelopment/CodeDesignerPS2) | PlayStation 2 debugger and toolkit for VS Code. It has a disassembler, a PCSX2 debugger, the CDS patch language, cheat tools, memory scanners, SOCOM II asset editors, packet capture and an MCP server for AI assistants. |
-| [**pcsx2**](https://github.com/FatalityDevelopment/pcsx2) | A PCSX2 fork whose PINE socket adds debugger, controller, network, picture and sound interfaces for CodeDesigner. |
-| [**Socom2Multiplayer**](https://github.com/FatalityDevelopment/Socom2Multiplayer) | A private SOCOM II online server in one container: DNS, patch download, DNAS, NAT, MUIS, MAS, MLS lobby and DME game worlds. It is verified on real consoles. |
-| [**DnaSDK**](https://github.com/FatalityDevelopment/DnaSDK) | A reverse-engineered DNAS "development kit" that brings DNAS authentication back for unmodified retail discs. |
-| [**SocomMapBuilder**](https://github.com/FatalityDevelopment/SocomMapBuilder) | Map, model, texture and animation editors for SOCOM. It can import SOCOM 3 / Combined Assault and GTA: San Andreas models. |
-| [**CheatCodeArchive**](https://github.com/FatalityDevelopment/CheatCodeArchive) | An archive of PS2 cheat codes used by CodeDesigner. |
-| [**PX86-NintendoDS**](https://github.com/FatalityDevelopment/PX86-NintendoDS) | A Nintendo DS emulator. |
 
 ## Members
 
