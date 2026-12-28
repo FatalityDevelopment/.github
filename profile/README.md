@@ -69,9 +69,10 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 <p><a href="https://github.com/FatalityDevelopment/discord-mcp#running">Get started</a> · <a href="https://github.com/FatalityDevelopment/discord-mcp">Repository</a></p>
 </td>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/FatalityDevelopment/.github/main/profile/images/glowcam.webp" alt="GlowCam with a drawn portrait, without filters on the left of a divider and with them on the right" width="100%">
-<h3>GlowCam 🤖</h3>
+<a href="https://github.com/FatalityDevelopment/GlowCam"><img src="https://raw.githubusercontent.com/FatalityDevelopment/.github/main/profile/images/glowcam.webp" alt="GlowCam with a drawn portrait, without filters on the left of a divider and with them on the right" width="100%"></a>
+<h3><a href="https://github.com/FatalityDevelopment/GlowCam">GlowCam</a> 🤖</h3>
 <p><b>A webcam studio for Windows.</b> Live face filters, camera controls and background effects, photos and videos, and a virtual camera for Zoom and Discord. It all runs on your own PC.</p>
+<p><a href="https://github.com/FatalityDevelopment/GlowCam#build-and-start">Get started</a> · <a href="https://github.com/FatalityDevelopment/GlowCam">Repository</a></p>
 </td>
 </tr>
 </table>
