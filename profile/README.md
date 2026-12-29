@@ -23,7 +23,7 @@ Fatality Development brings old games back to life. We reverse engineer them, bu
 <td width="50%" valign="top">
 <a href="https://github.com/FatalityDevelopment/PX86"><img src="https://raw.githubusercontent.com/FatalityDevelopment/PX86/main/Screenshots/ui/library.png" alt="The PX86 library" width="100%"></a>
 <h3><a href="https://github.com/FatalityDevelopment/PX86">PX86</a></h3>
-<p><b>Play natively.</b> Fourteen consoles in one Windows app, from the Game Boy to the PlayStation 2 and Xbox, with one library and one set of controls. No original firmware is required.</p>
+<p><b>Play natively.</b> Multiple consoles in one Windows app, from the Game Boy to the PlayStation 2 and Xbox, with one library and one set of controls. No original firmware is required.</p>
 <p><a href="https://px86.net/">Website</a> · <a href="https://px86.net/download.html">Download</a> · <a href="https://github.com/FatalityDevelopment/PX86">Repository</a></p>
 </td>
 <td width="50%" valign="top">
